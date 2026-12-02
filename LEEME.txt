@@ -1,0 +1,22 @@
+TRÁMITES PARA LA VIDA COTIDIANA — VERSIÓN CON PESTAÑAS E ÍNDICE VISUAL
+
+Archivos:
+- index.html: página principal.
+- css/estilos.css: diseño adaptable a ordenador, tablet y móvil.
+- js/app.js: menú móvil y resaltado de la pestaña del apartado visible.
+
+Mejoras:
+- Navegación superior con pestañas que llevan a los apartados.
+- Índice visual con tarjetas enlazadas a cada tema.
+- Esquema de cuatro pasos para completar un trámite online.
+- Directorio de organismos estatales y de Extremadura.
+- Enlaces revisados con las páginas oficiales disponibles; se han corregido rutas que redirigían a páginas generales.
+- Se incluyen enlaces a las aplicaciones oficiales cuando se ha podido confirmar su ficha o página oficial.
+
+Publicación en GitHub Pages:
+1. Descomprime el ZIP.
+2. Sube index.html y las carpetas css y js a la raíz del repositorio.
+3. Conserva la configuración de GitHub Pages que ya tienes (rama y carpeta de publicación).
+4. Confirma los cambios y espera a que GitHub Pages publique la nueva versión.
+
+La página es estática. La lista de comprobación funciona localmente y no envía ni almacena datos personales.
