@@ -1,0 +1,22 @@
+TRÁMITES PARA LA VIDA COTIDIANA — WEB ESTÁTICA
+
+Contenido:
+- index.html: página principal.
+- css/estilos.css: estilos adaptables a ordenador, tablet y móvil.
+- js/app.js: menú y pequeñas interacciones.
+- img/: recursos gráficos del sitio.
+
+Novedades de esta versión:
+- Apartado específico del SEXPE de Extremadura: descripción, trámites habituales, Oficina Virtual y enlace a la app oficial para Android.
+- Pasos básicos para registrarse en Cl@ve.
+- Pasos para obtener un certificado digital FNMT y enlaces oficiales.
+- Indicaciones de acceso web y móvil en los apartados de los organismos.
+- Se distingue entre organismos con app localizada y trámites que se realizan desde la web móvil.
+
+Publicación en GitHub Pages:
+1. Descomprime este ZIP.
+2. Sube index.html y las carpetas css, js e img a la raíz del repositorio.
+3. En GitHub, abre Settings > Pages y selecciona la rama y carpeta raíz que uses para publicar.
+4. Espera a que GitHub Pages termine la publicación.
+
+La web es estática: no guarda ni envía las respuestas de la lista de comprobación. Los enlaces externos abren páginas oficiales en otra pestaña.
