@@ -1,0 +1,21 @@
+TRÁMITES PARA LA VIDA COTIDIANA — WEB
+
+Esta versión incorpora la identidad visual corporativa:
+- Rojo principal #9E1B32 y rojo secundario #C4455A.
+- Azul oscuro #1F3A5F.
+- Gris oscuro #4A4A4A, gris claro #F3F4F6 y blanco.
+- Tipografía Aptos Display / Aptos con alternativas Calibri y Arial.
+
+Incluye:
+- Navegación por pestañas/enlaces a los apartados.
+- Índice visual y esquemas de navegación.
+- Directorio de organismos oficiales estatales y de Extremadura.
+- Enlaces a trámites y servicios web y referencias a aplicaciones móviles cuando se identifican.
+
+Publicación:
+1. Descomprime el ZIP.
+2. Sube index.html y las carpetas css y js a la raíz del repositorio GitHub Pages.
+3. Conserva la configuración existente de Settings > Pages.
+4. Si el navegador muestra la versión anterior, fuerza la recarga (Ctrl+F5 o Cmd+Shift+R).
+
+La web es estática y no recoge ni transmite datos personales introducidos por el usuario.
