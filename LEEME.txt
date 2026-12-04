@@ -1,0 +1,20 @@
+TRÁMITES PARA LA VIDA COTIDIANA — WEB POR PESTAÑAS
+
+Esta versión muestra un apartado cada vez. La navegación superior cambia de panel sin desplegar toda la guía en una página.
+La portada incluye un índice visual con tarjetas ilustradas que abren cada tema.
+
+Incluye:
+- Identidad corporativa roja y azul oscuro.
+- Pestañas independientes: Inicio, Administración, Impuestos, DGT, Empleo, Salud, Certificado y Cl@ve, Otros portales y Directorio.
+- Ilustraciones vectoriales originales integradas en la web.
+- Guía paso a paso para obtener el certificado digital con la aplicación oficial FNMT, con enlaces a Google Play, App Store y documentación oficial.
+- Diseño adaptable a móvil y ordenador.
+
+Publicación en GitHub Pages:
+1. Descomprime el ZIP.
+2. Sube index.html y las carpetas css y js a la raíz del repositorio.
+3. Conserva los ajustes existentes de Settings > Pages.
+4. Si aparece la versión anterior, fuerza la recarga del navegador.
+
+Nota FNMT:
+La vídeo identificación desde la app móvil está disponible actualmente para DNI vigente y tiene un coste de 2,99 € más impuestos. El certificado de persona física es gratuito. También se puede acreditar la identidad presencialmente o con DNIe vigente y PIN, según los requisitos indicados por FNMT.
